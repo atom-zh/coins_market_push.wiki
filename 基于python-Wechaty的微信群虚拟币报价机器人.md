@@ -44,6 +44,9 @@ class WECHAT: # wechaty token的配置
 class CoinGK: # CoinGeCko的币种列表
     PATH_JSON = path_root + '/conin_list_cgk.json'
 ```
+_目前我们使用的wechaty token是官方的免费版，仅7天试用期。如果要使用长期版本的话，您可以成为wechaty的贡献者，或者花钱购买。_
+_毕竟钱能解决的事情，都不算事情。_
+_还有一种方式，就是使用UOS的web协议登陆，插入链接_
 
 ### 2、主要代码
 
