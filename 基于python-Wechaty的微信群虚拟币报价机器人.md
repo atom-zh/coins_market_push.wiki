@@ -8,7 +8,7 @@ tags:
   - coins
 image: '暂无'
 ---
-本项目使用[python-wechaty](https://github.com/wechaty/python-wechaty)库，通过几行代码就能实现微信机器人的基础功能。
+本项目基于[python-wechaty](https://github.com/wechaty/python-wechaty)库，通过几行代码就能实现微信机器人的基础功能。
 
 ## 实现功能：
 
