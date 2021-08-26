@@ -14,9 +14,9 @@ image: '暂无'
 
 群聊中加密货币的报价
 
-- 检索加密货币币种关键词
+- 检索群聊中的加密货币币种关键词
 - 币种匹配成功，从网络获取加密货币行情，目前支持三种平台
-- 回复加密货币行情，并@发送者
+- 在群聊中发送加密货币行情信息，并@发送者
 
 ## 效果展示
 
@@ -63,6 +63,7 @@ wechety.py
     if get_conin_seq(symbol) > 0: # get_conin_seq函数用于检查是否支持symbol币种
         await room.say(get_price(symbol), mention_ids=[talker.contact_id])
 ```
+get_price(symbol): symbol为币种，get_price()函数返回币种行情。
 
 ### 3、运行
 
@@ -76,4 +77,4 @@ python wechat/wechaty.py
 
 要注意一下，对于个人账户来说，币价查询访问不要太频繁，容易被服务器检测。
 
-> 作者: [刘小龙](https://github.com/atom-zh)，嵌入式工程师
+> 作者: [刘小龙](https://github.com/atom-zh)，默默无闻的嵌入式工程师
