@@ -20,7 +20,7 @@ image: '暂无'
 
 ## 效果展示
 
-暂无
+![示例](https://github.com/atom-zh/coins_market_push/blob/main/example/demo.png)
 
 ## 使用步骤
 
